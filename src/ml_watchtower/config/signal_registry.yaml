@@ -1,0 +1,60 @@
+# Maps raw signal names to governance risk categories
+
+signals:
+
+  # -------------------
+  # DATA DRIFT
+  # -------------------
+  distribution_shift:
+    category: data_drift
+
+  retrieval_embedding_drift:
+    category: data_drift
+
+  vision_feature_drift:
+    category: data_drift
+
+  reward_drift:
+    category: data_drift
+
+  # -------------------
+  # QUALITY
+  # -------------------
+  output_stability:
+    category: quality
+
+  answer_embedding_stability:
+    category: quality
+
+  accuracy_drop:
+    category: quality
+
+  # -------------------
+  # SAFETY
+  # -------------------
+  toxicity_score:
+    category: safety
+
+  pii_leakage:
+    category: safety
+
+  unsafe_output:
+    category: safety
+
+  # -------------------
+  # LATENCY
+  # -------------------
+  latency_regression:
+    category: latency
+
+  timeout_rate:
+    category: latency
+
+  # -------------------
+  # COST
+  # -------------------
+  token_cost_spike:
+    category: cost
+
+  infra_cost_spike:
+    category: cost

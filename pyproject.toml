@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-watchtower"
+version = "0.1.0"
+description = "Agentic, model-agnostic AI monitoring and governance control plane"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Santanu Mitra" }
+]
+
+[tool.setuptools.package-data]
+ml_watchtower = [
+    "config/*.yaml"
+]
+
+dependencies = [
+  "langgraph",
+  "numpy",
+  "pandas",
+  "requests",
+  "mlflow",
+]
+
+[project.optional-dependencies]
+llm = [
+  "transformers",
+  "torch",
+]
+
+[project.scripts]
+ml-watchtower = "ml_watchtower.cli.run_watchtower:main"
